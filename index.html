@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<title>Көкжиек Манга — қазақ тіліндегі манга</title>
+<meta name="claude:search" content="Kazakh-language manga site home page. Introduces an artist’s original manga published in Kazakh, with links to translation log, blog, gallery and contact pages. Styled in Kazakhstan sky blue and golden sun colours with a steppe, yurt and eagle feel. Also known as a Kazakh manga portfolio.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@600;700&family=Noto+Sans:wght@400;500;700&display=swap">
+<style>
+:root{
+  --sky:#00afca; --sky-d:#007f94; --gold:#fec50c; --gold-d:#c99600;
+  --bg:#f4fbfd; --card:#ffffff; --ink:#12313a; --muted:#4d6a73; --line:#bfe6ee;
+  --steppe:#e9f5d9;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --sky:#2cc4de; --sky-d:#0b4f5c; --gold:#fec50c; --gold-d:#e0b020;
+    --bg:#0c1d22; --card:#13292f; --ink:#e6f4f7; --muted:#9ec0c8; --line:#25525d; --steppe:#16301f;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --sky:#2cc4de; --sky-d:#0b4f5c; --gold:#fec50c; --gold-d:#e0b020;
+  --bg:#0c1d22; --card:#13292f; --ink:#e6f4f7; --muted:#9ec0c8; --line:#25525d; --steppe:#16301f;
+  color-scheme:dark;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans","Hiragino Sans","Yu Gothic",sans-serif;line-height:1.75}
+a{color:inherit}
+.ornament{height:22px;background:
+  linear-gradient(135deg,transparent 40%,var(--gold) 40% 60%,transparent 60%) 0 0/22px 22px,
+  linear-gradient(45deg,transparent 40%,var(--gold) 40% 60%,transparent 60%) 0 0/22px 22px,
+  var(--sky-d)}
+header{background:var(--sky);color:#fff;text-align:center;padding:28px 16px 18px}
+header .sun{width:84px;height:84px;display:block;margin:0 auto 6px}
+header h1{font-family:"Noto Serif",Georgia,serif;font-size:clamp(1.9rem,6vw,3rem);margin:0;letter-spacing:.04em;color:#fff;text-shadow:0 2px 0 rgba(0,0,0,.18)}
+header p{margin:6px 0 0;font-size:1rem}
+header .ja{font-size:.82rem;opacity:.9}
+nav{background:var(--sky-d);display:flex;flex-wrap:wrap;justify-content:center;gap:6px;padding:10px 8px}
+nav a{color:#fff;text-decoration:none;padding:7px 16px;border-radius:999px;font-weight:700;font-size:.95rem;border:2px solid transparent}
+nav a:hover,nav a[aria-current]{background:var(--gold);color:#12313a}
+main{max-width:960px;margin:0 auto;padding:28px 16px 12px}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:22px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:18px;padding:24px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:10px;background:var(--gold)}
+.hero h2{font-family:"Noto Serif",Georgia,serif;margin:0 0 8px;font-size:1.6rem;color:var(--sky-d)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .hero h2{color:var(--sky)}}
+:root[data-theme="dark"] .hero h2{color:var(--sky)}
+.hero p{margin:0 0 10px}
+.ja{color:var(--muted);font-size:.85rem}
+.btn{display:inline-block;background:var(--gold);color:#12313a;font-weight:700;text-decoration:none;padding:10px 22px;border-radius:999px;margin-top:6px;border:2px solid var(--gold-d)}
+.btn:hover{background:var(--sky);color:#fff;border-color:var(--sky-d)}
+.scene{width:100%;height:auto;display:block;border-radius:12px}
+h3.sec{font-family:"Noto Serif",Georgia,serif;font-size:1.35rem;margin:34px 0 12px;display:flex;align-items:center;gap:10px}
+h3.sec::before{content:"";width:14px;height:14px;background:var(--gold);transform:rotate(45deg);border:2px solid var(--gold-d);flex:none}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.card{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:16px;text-decoration:none;display:block}
+.card:hover{border-color:var(--gold)}
+.card .ico{font-size:1.6rem}
+.card b{display:block;font-size:1.05rem;margin:2px 0}
+.card span{color:var(--muted);font-size:.88rem}
+.works{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px}
+.work{background:var(--card);border:2px solid var(--line);border-radius:14px;overflow:hidden}
+.cover{aspect-ratio:3/4;background:linear-gradient(160deg,var(--sky),var(--steppe));display:grid;place-items:center;font-family:"Noto Serif",serif;font-size:1.1rem;color:#12313a;text-align:center;padding:10px}
+.work div.t{padding:10px 12px;font-size:.9rem}
+.news{background:var(--steppe);border-left:8px solid var(--gold);border-radius:10px;padding:14px 18px;margin-top:8px}
+.news p{margin:4px 0}
+footer{margin-top:36px;text-align:center;font-size:.85rem;color:var(--muted);padding:0 16px 24px}
+footer .ornament{margin-bottom:14px}
+@media (max-width:720px){.hero{grid-template-columns:1fr;padding:18px}}
+</style>
+</head>
+<body>
+<div class="ornament" aria-hidden="true"></div>
+<header>
+  <svg class="sun" viewBox="0 0 100 100" aria-hidden="true">
+    <g stroke="#fec50c" stroke-width="5" stroke-linecap="round">
+      <path d="M50 4v14M50 82v14M4 50h14M82 50h14M17 17l10 10M73 73l10 10M83 17L73 27M27 73L17 83"/>
+      <path d="M31 8l5 13M69 8l-5 13M31 92l5-13M69 92l-5-13M8 31l13 5M92 31l-13 5M8 69l13-5M92 69l-13-5"/>
+    </g>
+    <circle cx="50" cy="50" r="22" fill="#fec50c"/>
+  </svg>
+  <h1>Көкжиек Манга</h1>
+  <p>Қазақ тіліндегі манга · Менің сурет әлемім</p>
+  <p class="ja">カザフ語で届ける、わたしのマンガ（Көкжиек＝地平線）</p>
+</header>
+<nav aria-label="Негізгі мәзір">
+  <a href="index.html" aria-current="page">Басты бет</a>
+  <a href="translation.html">Аударма журналы</a>
+  <a href="blog.html">Блог</a>
+  <a href="gallery.html">Галерея</a>
+  <a href="contact.html">Байланыс</a>
+</nav>
+<main>
+  <section class="hero">
+    <div>
+      <h2>Қош келдіңіз!</h2>
+      <p>Бұл жерде мен өз мангамды қазақ тілінде жариялаймын. Кең дала, биік аспан және жаңа тарихтар — бәрі бір бетте.</p>
+      <p class="ja">ようこそ！ここでは自作のマンガをカザフ語で発信していきます。広い草原と高い空、そして新しい物語をひとつのページに。</p>
+      <a class="btn" href="gallery.html">Галереяға өту →</a>
+    </div>
+    <svg class="scene" viewBox="0 0 320 220" role="img" aria-label="Дала, киіз үй және қыран">
+      <rect width="320" height="220" fill="#00afca"/>
+      <circle cx="250" cy="52" r="20" fill="#fec50c"/>
+      <g stroke="#fec50c" stroke-width="3" stroke-linecap="round"><path d="M250 18v8M250 78v8M216 52h8M276 52h8M226 28l6 6M268 70l6 6M274 28l-6 6M232 70l-6 6"/></g>
+      <path d="M0 150Q80 120 160 148T320 140V220H0Z" fill="#8fcf5a"/>
+      <path d="M0 178Q100 154 200 176T320 168V220H0Z" fill="#6fb844"/>
+      <g transform="translate(70 118)">
+        <path d="M0 52V28Q0 4 30 4T60 28V52Z" fill="#fff8e6" stroke="#c99600" stroke-width="3"/>
+        <path d="M-6 30Q30-16 66 30Z" fill="#fff8e6" stroke="#c99600" stroke-width="3"/>
+        <path d="M22 52V34Q30 26 38 34V52Z" fill="#007f94"/>
+        <path d="M0 40h60" stroke="#fec50c" stroke-width="3"/>
+      </g>
+      <g transform="translate(180 40)" fill="#12313a">
+        <path d="M0 22Q22 4 40 20Q58 4 80 22Q58 16 40 34Q22 16 0 22Z"/>
+        <circle cx="40" cy="22" r="4"/>
+      </g>
+    </svg>
+  </section>
+
+  <h3 class="sec">Жаңа жарияланымдар <span class="ja">/ 新着作品</span></h3>
+  <div class="works">
+    <div class="work"><div class="cover">Жақында<br>Coming soon</div><div class="t">1-тарау · жоба<br><span class="ja">第1話（準備中）</span></div></div>
+    <div class="work"><div class="cover">Жақында<br>Coming soon</div><div class="t">Қысқа манга<br><span class="ja">読み切り（準備中）</span></div></div>
+    <div class="work"><div class="cover">Жақында<br>Coming soon</div><div class="t">Иллюстрация<br><span class="ja">イラスト（準備中）</span></div></div>
+  </div>
+
+  <h3 class="sec">Сайт мәзірі <span class="ja">/ サイトメニュー</span></h3>
+  <div class="cards">
+    <a class="card" href="translation.html"><div class="ico">📖</div><b>Аударма журналы</b><span>Аударма барысы · 翻訳ログ</span></a>
+    <a class="card" href="blog.html"><div class="ico">🖋️</div><b>Блог</b><span>Күнделік · ブログ</span></a>
+    <a class="card" href="gallery.html"><div class="ico">🎨</div><b>Галерея</b><span>Суреттер мен манга · ギャラリー</span></a>
+    <a class="card" href="contact.html"><div class="ico">✉️</div><b>Байланыс</b><span>Хабарласу · お問い合わせ</span></a>
+  </div>
+
+  <h3 class="sec">Хабарландыру <span class="ja">/ お知らせ</span></h3>
+  <div class="news">
+    <p><b>Сайт ашылды!</b> Алғашқы тарау жақында шығады.</p>
+    <p class="ja">サイトをオープンしました！最初の話はまもなく公開予定です。</p>
+  </div>
+</main>
+<footer>
+  <div class="ornament" aria-hidden="true"></div>
+  <p>© Көкжиек Манга · Барлық құқықтар қорғалған</p>
+</footer>
+</body>
+</html>
