@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<title>Аударма журналы — Көкжиек Манга</title>
+<meta name="claude:search" content="Translation log page of a Kazakh manga site. Shows Japanese manga lines with their Kazakh translations and word-by-word grammar breakdowns, with a sidebar linking to grammar, novel, study blog and dictionary pages. Sky blue and gold Kazakhstan styling.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,600;0,700;1,400&family=Noto+Sans:wght@400;500;700&display=swap">
+<style>
+:root{--sky:#00afca;--sky-d:#007f94;--gold:#fec50c;--gold-d:#c99600;--bg:#f4fbfd;--card:#fff;--ink:#12313a;--muted:#4d6a73;--line:#bfe6ee;--head:#0b4f5c;--accent:#007f94;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--sky:#2cc4de;--bg:#0c1d22;--card:#13292f;--ink:#e6f4f7;--muted:#9ec0c8;--line:#25525d;--accent:#2cc4de;color-scheme:dark}}
+:root[data-theme="dark"]{--sky:#2cc4de;--bg:#0c1d22;--card:#13292f;--ink:#e6f4f7;--muted:#9ec0c8;--line:#25525d;--accent:#2cc4de;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans","Hiragino Sans","Yu Gothic",sans-serif;line-height:1.75}
+.orn{height:18px;background:linear-gradient(135deg,transparent 40%,var(--gold) 40% 60%,transparent 60%) 0 0/18px 18px,linear-gradient(45deg,transparent 40%,var(--gold) 40% 60%,transparent 60%) 0 0/18px 18px,var(--sky-d)}
+nav{background:var(--sky);display:flex;align-items:center;justify-content:space-between;padding:0 24px;min-height:60px;position:sticky;top:env(safe-area-inset-top,0px);z-index:100;border-bottom:4px solid var(--gold)}
+.logo{font-family:"Noto Serif",serif;font-weight:700;font-size:1.3rem;color:#fff;text-decoration:none}
+.links{display:flex;gap:20px}
+.links a{color:#fff;text-decoration:none;font-weight:700;font-size:.95rem;padding:4px 0;border-bottom:3px solid transparent}
+.links a:hover,.links a.on{border-color:var(--gold);color:#12313a;background:var(--gold);padding:4px 10px;border-radius:6px}
+.ham{display:none;background:none;border:0;cursor:pointer;padding:6px;flex-direction:column;gap:5px}
+.ham span{display:block;width:26px;height:3px;background:#fff;border-radius:2px}
+@media(max-width:640px){nav{padding:0 14px}.ham{display:flex}.links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--sky-d);flex-direction:column;gap:0;border-bottom:4px solid var(--gold)}.links.open{display:flex}.links a{padding:14px 20px;border-bottom:1px solid rgba(255,255,255,.2)}}
+.ph{background:var(--head);color:#fff;text-align:center;padding:36px 16px 30px}
+.ph h1{font-family:"Noto Serif",serif;font-size:clamp(1.7rem,5vw,2.5rem);margin:0;color:var(--gold)}
+.ph p{margin:6px 0 0;opacity:.85}
+.layout{max-width:1060px;margin:36px auto 56px;padding:0 20px;display:flex;gap:28px;align-items:flex-start}
+.main{flex:3;min-width:0}.side{flex:1;min-width:200px}
+.back{display:inline-block;color:var(--accent);font-weight:700;text-decoration:none;margin-bottom:22px}
+.card{background:var(--card);border:2px solid var(--line);border-radius:12px;margin-bottom:26px;overflow:hidden;box-shadow:5px 5px 0 var(--line)}
+.ch{background:var(--head);color:#fff;padding:14px 20px;display:flex;gap:14px;align-items:flex-start}
+.num{background:var(--gold);color:#12313a;font-weight:700;border-radius:50%;width:32px;height:32px;flex:none;display:grid;place-items:center;font-size:.85rem}
+.jp{font-size:1.1rem;line-height:1.5}.jp small{display:block;font-size:.75rem;opacity:.7;margin-top:3px}
+.kk{background:var(--sky);color:#12313a;padding:12px 20px 12px 56px;font-family:"Noto Serif",serif;font-style:italic;font-size:1.08rem;position:relative;border-block:2px solid var(--sky-d)}
+.kk::before{content:"🇰🇿";position:absolute;left:18px;top:50%;transform:translateY(-50%);font-style:normal}
+.tg{background:none;border:0;border-top:1px solid var(--line);color:var(--ink);cursor:pointer;font:700 .85rem "Noto Sans",sans-serif;padding:11px 20px;width:100%;text-align:left;display:flex;justify-content:space-between}
+.tg:hover{background:var(--line)}
+.body{display:none;padding:18px 20px}.body.open{display:block}
+.bt{font-size:.8rem;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--accent);margin:0 0 12px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.w{display:grid;grid-template-columns:170px 1fr;gap:4px 18px;padding:12px 0;border-top:1px dashed var(--line)}
+.w:first-of-type{border-top:0;padding-top:0}
+.wk{font-family:"Noto Serif",serif;font-weight:700;color:var(--accent)}
+.wd{font-size:.92rem}
+.ref{color:var(--muted);font-size:.84rem;font-style:italic}
+.tag{display:inline-block;background:var(--line);color:var(--ink);border-radius:4px;font-size:.72rem;font-weight:700;padding:1px 8px;margin-left:4px;vertical-align:middle}
+.sb{background:var(--card);border:2px solid var(--line);border-radius:12px;box-shadow:4px 4px 0 var(--line);padding:18px;position:sticky;top:calc(80px + env(safe-area-inset-top,0px))}
+.sb h3{font-size:.85rem;letter-spacing:2px;text-transform:uppercase;color:var(--accent);margin:0 0 12px;padding-bottom:8px;border-bottom:2px solid var(--line)}
+.sl{display:flex;gap:8px;align-items:center;text-decoration:none;color:var(--ink);font-weight:700;font-size:.92rem;padding:10px 6px;border-bottom:1px dashed var(--line)}
+.sl:last-child{border:0}.sl::before{content:"▶";font-size:.65rem;color:var(--gold-d)}
+.sl:hover{background:var(--line)}
+footer{background:var(--head);color:#fff;text-align:center;padding:28px 16px;border-top:4px solid var(--gold);font-size:.88rem}
+footer a{color:var(--gold);text-decoration:none;margin:0 8px}
+@media(max-width:760px){.layout{flex-direction:column}.side{width:100%}.sb{position:static}.w{grid-template-columns:1fr}.ch{flex-direction:column;gap:8px}}
+</style>
+</head>
+<body>
+<nav>
+  <a class="logo" href="index.html">🦅 Көкжиек Манга</a>
+  <button class="ham" id="ham" aria-label="Мәзір"><span></span><span></span><span></span></button>
+  <div class="links" id="links">
+    <a href="index.html">Басты бет</a>
+    <a href="translation.html" class="on">Аударма журналы</a>
+    <a href="blog.html">Блог</a>
+    <a href="gallery.html">Галерея</a>
+    <a href="contact.html">Байланыс</a>
+  </div>
+</nav>
+<div class="orn" aria-hidden="true"></div>
+<div class="ph">
+  <h1>📜 Аударма журналы</h1>
+  <p>Жапон тіліндегі түпнұсқа → қазақша аударма + сөздік талдау</p>
+  <p style="font-size:.85rem">翻訳ログ：日本語の原文 → カザフ語訳 ＋ 単語・文法の解説</p>
+</div>
+<div class="orn" aria-hidden="true"></div>
+
+<div class="layout">
+<div class="main">
+  <a class="back" href="index.html">← Басты бет</a>
+
+  <div class="card">
+    <div class="ch"><div class="num">★</div><div class="jp">「私の人生は、その瞬間から始まったような気がする。」<small>小説翻訳 / Әдеби аударма</small></div></div>
+    <div class="kk">«Менің өмірім сол сәттен басталған сияқты көрінеді.»</div>
+    <button class="tg" onclick="tg(this)"><span>🔍 Сөздер мен грамматика талдауы</span><span>▲</span></button>
+    <div class="body open">
+      <p class="bt">Сөздер талдауы</p>
+      <div class="w"><div class="wk">Менің өмірім</div><div class="wd">「私の人生」<br><em>мен</em>（私）の属格 <em>менің</em>＋<em>өмір</em>（人生）に所有語尾 <em>-ім</em>。<span class="tag">ілік септік</span><br><span class="ref">カザフ語は「私の」と「〜の（所有語尾）」を両方つけて二重に示すのが自然。</span></div></div>
+      <div class="w"><div class="wk">сол сәттен</div><div class="wd">「その瞬間から」<br><em>сол</em> = その ／ <em>сәт</em> = 瞬間 ／ <em>-тен</em> = 〜から<span class="tag">шығыс септік（奪格）</span></div></div>
+      <div class="w"><div class="wk">басталған</div><div class="wd">「始まった（ような）」<br><em>басталу</em>（始まる）の過去分詞 <em>-ған</em>。名詞を修飾したり、後ろの <em>сияқты</em> に接続したりする形。<span class="tag">-ған 形動詞</span></div></div>
+      <div class="w"><div class="wk">сияқты</div><div class="wd">「〜のように」「〜みたいに」<br><span class="ref">英語の "as if / like" に近い。「気がする」のやわらかい推量を作る。</span></div></div>
+      <div class="w"><div class="wk">көрінеді</div><div class="wd">「見える・思われる」<br><em>көріну</em>（見える）の現在形3人称。「〜のように見える」→「〜という気がする」。</div></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="ch"><div class="num">1</div><div class="jp">「よし！河童を捕まえて一攫千金目指すぞ！」<small>Түпнұсқа / Жапон диалогы</small></div></div>
+    <div class="kk">«Жарайды! Каппаны ұстап, бір сәтте байып кетемін!»</div>
+    <button class="tg" onclick="tg(this)"><span>🔍 Сөздер мен грамматика талдауы</span><span>▲</span></button>
+    <div class="body open">
+      <p class="bt">Сөздер талдауы</p>
+      <div class="w"><div class="wk">Жарайды!</div><div class="wd">「よし！」「オッケー！」<br><span class="ref">直訳は「（それで）よい」。気合いの入った掛け声として自然。</span></div></div>
+      <div class="w"><div class="wk">Каппаны</div><div class="wd">「河童を」<br>日本文化の語なので <em>каппа</em> とそのまま音写するのが自然。<em>-ны</em> は「〜を」を表す対格語尾。<span class="tag">табыс септік（対格）</span><br><span class="ref">必要なら注記：<em>жапон аңызындағы жаратылыс</em>（日本の伝説の生き物）。</span></div></div>
+      <div class="w"><div class="wk">ұстап</div><div class="wd">「捕まえて」<br><em>ұстау</em>（捕まえる）＋ <em>-п</em>。文をつなぐ「〜して」の形。<span class="tag">-п 副動詞</span></div></div>
+      <div class="w"><div class="wk">бір сәтте</div><div class="wd">「一気に」「あっという間に」<br><em>бір</em> = 一 ／ <em>сәт</em> = 瞬間 ／ <em>-те</em> = 〜に（位格）。</div></div>
+      <div class="w"><div class="wk">байып кетемін</div><div class="wd">「金持ちになってしまうぞ」<br><em>байу</em>（豊かになる）＋ <em>кету</em>（〜してしまう）。<em>-мін</em> は1人称の語尾。<span class="tag">補助動詞 кету</span><br><span class="ref">「一攫千金」の突然の変化は <em>кету</em> が担う。</span></div></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="ch"><div class="num">2</div><div class="jp">「借金作ってなにしてるの？」<small>Түпнұсқа / Жапон диалогы</small></div></div>
+    <div class="kk">«Қарызға батып, не істеп жүрсің?»</div>
+    <button class="tg" onclick="tg(this)"><span>🔍 Сөздер мен грамматика талдауы</span><span>▲</span></button>
+    <div class="body open">
+      <p class="bt">Сөздер талдауы</p>
+      <div class="w"><div class="wk">Қарызға батып</div><div class="wd">「借金を作って」→「借金にはまって」<br><em>қарыз</em> = 借金 ／ <em>-ға</em> = 〜に ／ <em>батып</em> = 沈んで。<span class="tag">жатыс септік（与格）</span><br><span class="ref">「借金に沈む」が自然なカザフ語の言い回し。「作る」を直訳した <em>қарыз жасап</em> よりも口語的。</span></div></div>
+      <div class="w"><div class="wk">не</div><div class="wd">「何」<br>疑問詞。「なに」に相当。</div></div>
+      <div class="w"><div class="wk">істеп жүрсің</div><div class="wd">「しているの？」<br><em>істеу</em>（する）＋ <em>жүру</em>（〜している）の継続表現。<em>-сің</em> は「あなた（親しい相手）」の語尾。<span class="tag">істеп жүр（継続）</span></div></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="ch"><div class="num">3</div><div class="jp">「あんたなんか人間じゃない」<small>Түпнұсқа / Жапон диалогы</small></div></div>
+    <div class="kk">«Сен адам да емессің.»</div>
+    <button class="tg" onclick="tg(this)"><span>🔍 Сөздер мен грамматика талдауы</span><span>▲</span></button>
+    <div class="body open">
+      <p class="bt">Сөздер талдауы</p>
+      <div class="w"><div class="wk">Сен</div><div class="wd">「あんた」<br>親しい相手や目下に使う「きみ・おまえ」。丁寧な <em>сіз</em> を避けることで、見下した気持ちを出す。</div></div>
+      <div class="w"><div class="wk">адам да</div><div class="wd">「人間でさえ」<br><em>адам</em> = 人間 ／ <em>да</em> = 〜も・〜さえ。「なんか」の強い否定のニュアンスを担う。</div></div>
+      <div class="w"><div class="wk">емессің</div><div class="wd">「〜ではない」<br><em>емес</em>（否定の「ない」）＋ <em>-сің</em>（あなたは）。<span class="tag">болымсыз форма（否定）</span></div></div>
+      <div class="w"><div class="wk">⚠️ сіз を使わない理由</div><div class="wd">ここでは意図的に失礼な <em>сен</em> を選んだ。相手への侮蔑を表す場面だから。</div></div>
+    </div>
+  </div>
+  <!-- Қосымша жазбалар осында қосылады -->
+</div>
+
+<aside class="side">
+  <div class="sb">
+    <h3>📂 メニュー</h3>
+    <a class="sl" href="grammar.html">文法ノート</a>
+    <a class="sl" href="novel.html">小説翻訳</a>
+    <a class="sl" href="studyblog.html">勉強のひとことブログ</a>
+    <a class="sl" href="dictionary.html">辞書</a>
+  </div>
+</aside>
+</div>
+
+<footer>
+  <div class="orn" style="margin:-28px -16px 18px" aria-hidden="true"></div>
+  <p><a href="index.html">Басты бет</a><a href="translation.html">Аударма журналы</a><a href="blog.html">Блог</a><a href="gallery.html">Галерея</a><a href="contact.html">Байланыс</a></p>
+  <p style="opacity:.7">© Көкжиек Манга</p>
+</footer>
+<script>
+function tg(b){var d=b.nextElementSibling;d.classList.toggle('open');b.lastElementChild.textContent=d.classList.contains('open')?'▲':'▼'}
+var h=document.getElementById('ham'),l=document.getElementById('links');
+h.addEventListener('click',function(){l.classList.toggle('open')});
+</script>
+</body>
+</html>
